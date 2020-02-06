@@ -9,4 +9,4 @@ This is a project for learning-based games.
 * Install & running
 * How to contribute
 * License
-* Third party license
+* Third party licenses
