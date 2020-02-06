@@ -8,7 +8,7 @@ This is a project for learning-based games.
 * [The Interface](https://github.com/brisdalen/213OSB/wiki/The-Interface)
 * Game 1
 * Install & running
-* Softwares and techonologies
+* Softwares and technologies
 * How to contribute
 * License
-* Third party licenses
+* Third-party licenses
