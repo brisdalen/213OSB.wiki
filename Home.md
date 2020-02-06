@@ -6,7 +6,7 @@ This is a project for learning-based games.
 * Intention
 * [The Interface](https://github.com/brisdalen/213OSB/wiki/The-Interface)
 * Game 1
+* Install & running
 * How to contribute
 * License
 * Third party license
-* Install & running
