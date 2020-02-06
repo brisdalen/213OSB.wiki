@@ -8,3 +8,5 @@ This is a project for learning-based games.
 * Game 1
 * How to contribute
 * License
+* Third party license
+* Install & running
