@@ -1,4 +1,4 @@
-This project is licensed under the MIT license. We have chosen this license due to how permissive, clear and readable it is. 
+This project is licensed under the MIT license. We have chosen this license due to how non-restrictive, clear and readable it is. 
 
 Copyright 2020 Open Source Bois
 
