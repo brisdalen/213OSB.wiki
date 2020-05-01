@@ -10,5 +10,5 @@ This is a project for learning-based games, created in a course for Open Source 
 * Install & running
 * Softwares and technologies
 * How to contribute
-* License
+* [License](https://github.com/brisdalen/213OSB/wiki/License)
 * Third-party licenses
