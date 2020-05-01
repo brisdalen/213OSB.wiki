@@ -1,4 +1,4 @@
-Here is a list of all the third-party tools we have used, and their licenses. 
+Here is a list of all the third-party tools we have used, and their licenses. Git and GitKraken has been used as tools for Version Control, whilst Godot and OpenJDK has been crucial for the first game and the interface.
 
 <details>
   <summary> Git License </summary>\
