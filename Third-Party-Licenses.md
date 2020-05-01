@@ -1,7 +1,8 @@
 Here is a list of all the third-party tools we have used, and their licenses. 
 
 <details>
-  <summary> Git License </summary>
+  <summary> Git License </summary>\
+
 GIT TRADEMARK POLICY
 1 Purpose
 The Git Project is a member project of Software Freedom Conservancy ("Conservancy"). Conservancy holds rights in the Marks on behalf of the Git Project in accordance with its non- profit charitable mission.
