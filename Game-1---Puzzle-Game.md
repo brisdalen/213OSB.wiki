@@ -7,6 +7,8 @@ The one under is something we want to create. It’s some kind of puzzle that is
 
 The first game is to create a similar type of puzzle that people can write in their sentences and make it into a puzzle. The puzzle game is created from a text file that gets converted into a picture. The picture then gets shuffle, and the player needs to move it back to the right position.
 
+![the process](https://i.gyazo.com/13b6cdc4d2cf16c0020440058158ffc2.png)
+
 The player or creator will get an [interface](https://github.com/brisdalen/213OSB/wiki/The-Interface) window after starting the application where they can choose between  create/edit the existed text file that the puzzle is based on or launching the game and play.
 
 
