@@ -6,7 +6,7 @@ This is a project for learning-based games, created in a course for Open Source 
 * Motivation
 * [The Developers](https://github.com/brisdalen/213OSB/wiki/The-Developers)
 * [The Interface](https://github.com/brisdalen/213OSB/wiki/The-Interface)
-* [https://github.com/brisdalen/213OSB/wiki/Game-1---Puzzle-game](Game 1 - Puzzle Game)
+* [Game 1 - Puzzle Game](https://github.com/brisdalen/213OSB/wiki/Game-1---Puzzle-game)
 * Install & running
 * [Softwares & Technologies](https://github.com/brisdalen/213OSB/wiki/Softwares-&-Technologies)
 * How to contribute
