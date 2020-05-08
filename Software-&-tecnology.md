@@ -6,5 +6,6 @@ design, and looking good in both 2D and 3D game creation. The platform allowed u
 
 
 # Java
-We also use [Java](oracle.com/java/technologies/javase-downloads.html)11 or higher.
+![Java(picture)](https://seeklogo.com/images/J/java-logo-7833D1D21A-seeklogo.com.png)
+We also use [Java](oracle.com/java/technologies/javase-downloads.html) 11 or higher.
 The reason we choose to use Java is that the team feels most comfortable using it since we all have the same background learning the language.
