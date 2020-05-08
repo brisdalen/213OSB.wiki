@@ -1,6 +1,6 @@
 # Game engine
-The game engine we are using is an Open Source game engine called Godot.
 ![Godot(Picture)](https://godotengine.org/themes/godotengine/assets/logo.svg)
+The game engine we are using is an Open Source game engine called [Godot](https://godotengine.org/).
 Godot is a game engine that is easy to program, has an innovative
 design, and looking good in both 2D and 3D game creation. The platform allowed us to express our ideas and create games.
 
