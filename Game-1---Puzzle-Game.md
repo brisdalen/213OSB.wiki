@@ -7,12 +7,6 @@ The one under is something we want to create. It’s some kind of puzzle that is
 
 The first game is to create a similar type of puzzle that people can write in their sentences and make it into a puzzle. The puzzle game is created from a text file that gets converted into a picture. The picture then gets shuffle, and the player needs to move it back to the right position.
 
-The player or creator will get an [interface](https://github.com/brisdalen/213OSB/wiki/The-Interface)window after starting the application where they can choose between  create/edit the existed text file that the puzzle is based on or launching the game and play.
+The player or creator will get an [interface](https://github.com/brisdalen/213OSB/wiki/The-Interface) window after starting the application where they can choose between  create/edit the existed text file that the puzzle is based on or launching the game and play.
 
-
-
-If the user chooses to launch the game, the player will be able to play the game.
-
-If the user chooses to edit, then they will get access to editor mode where they can edit the text file the puzzle is based on. The user will able to edit foreground, background, text size, and the text on this version. They can also save, load, and export the text file.
-![Interface editor 1](https://i.gyazo.com/19dc9eae5c66163322e6e313adaac948.png)
 
