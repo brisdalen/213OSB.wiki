@@ -6,5 +6,11 @@ The one under is something we want to create. It’s some kind of puzzle that is
 
 
 The first game is to create a similar type of puzzle that people can write in their sentences and transfer them into a puzzle. The player or creator will get an interface where they can choose between launching the game or create/edit the existed text file that the puzzle is based on.
+
 ![Interface 1](https://i.gyazo.com/ea654cc106b603c10925b843c081a2d5.png)
+
+If the user choose to launch the game, the player will be able to play the game.
+
+If the user choose to edit, then they will get access to editor mode where they can edit the text file the puzzle is based on. The user will able to edit foreground, background, text size and the text on this version. They can also save, load and export the text file.
+[interface editor1](https://i.gyazo.com/19dc9eae5c66163322e6e313adaac948.png)
 
