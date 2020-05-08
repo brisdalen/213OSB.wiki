@@ -1,0 +1,9 @@
+# Game engine
+The game engine we are using is an Open Source game engine called Godot.
+Godot is a game engine that is easy to program, has an innovative
+design, and looking good in both 2D and 3D game creation. The platform allowed us to express our ideas and create games.
+
+
+# Java
+We also use Java 11 or higher.
+The reason we choose to use Java is that the team feels most comfortable using it since we all have the same background learning the language.
