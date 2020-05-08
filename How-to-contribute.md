@@ -13,4 +13,4 @@ To contribute to the project, you would have to follow our internal development 
 3. Work on whatever you want that you want to contribute with (anything and everythign is appreciated greatly!) and push this to your personal branch. Remember to add unnecessary files to .gitignore. Push only java-, property-, text- or game files.
 4. Send a pull request to the main repository's 'dev' branch (`brisdalen/dev`) with either self-explanatory commit messages or comments otherwise.
 5. We will review your pull requests, and try to get in contact with you if there are changes we have questions about (firstly as review-comments on the pull request itself). 
-6. If the review is successful, we will accept the pull request and add you to the list of contributors!
+6. If the review is successful, we will accept the pull request and add you to the [list of contributors](https://github.com/brisdalen/213OSB/wiki/List-of-contributors)!
