@@ -12,5 +12,5 @@ The first game is to create a similar type of puzzle that people can write in th
 If the user choose to launch the game, the player will be able to play the game.
 
 If the user choose to edit, then they will get access to editor mode where they can edit the text file the puzzle is based on. The user will able to edit foreground, background, text size and the text on this version. They can also save, load and export the text file.
-[interface editor1](https://i.gyazo.com/19dc9eae5c66163322e6e313adaac948.png)
+![Interface editor 1](https://i.gyazo.com/19dc9eae5c66163322e6e313adaac948.png)
 
