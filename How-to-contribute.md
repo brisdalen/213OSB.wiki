@@ -19,6 +19,8 @@ To contribute to the project, you would have to follow our internal development 
 5. We will review your pull requests, and try to get in contact with you if there are changes we have questions about (firstly as review-comments on the pull request itself). 
 6. If the review is successful, we will accept the pull request and add you to the [list of contributors!](https://github.com/brisdalen/213OSB/wiki/List-of-contributors)
 
+![The workflow model illustrated](https://i.gyazo.com/56b1908bad25363bf6e99d42eae44468.png)
+
 ### To add new games to the project
 1. First of all, you need to create your game, in either Godot or Java, but we recommend Godot. Create the game in its own folder inside the cloned repository.
 2. After your game is finished, create an Exports folder, and create separate folders for which operating systems you want your game to be for. In Godot it is very simple to export your game for Windows, macOS and linux systems, so if your game is made in Godot, create a `windows`, `mac` and `linux` folder, and export versions into the corresponding folder.
