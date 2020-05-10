@@ -9,6 +9,11 @@ The first game is to create a similar type of puzzle that people can write in th
 
 ![the process](https://i.gyazo.com/04a6f596fb999df8ad3dee03d7743a36.png)
 
-The player or creator will get an [interface](https://github.com/brisdalen/213OSB/wiki/The-Interface) window after starting the application where they can choose between  create/edit the existed text file that the puzzle is based on or launching the game and play.
+The player or creator will get an [interface](https://github.com/brisdalen/213OSB/wiki/The-Interface) window after starting the application where they can choose between create/edit the existed text file that the puzzle is based on or launching the game and play.
 
+Pressing "launch game 1" will open the puzzle game!
+
+![The puzzle game starting screen](https://i.imgur.com/t1Uwj2Y.png)
+
+![The Game itself](https://i.imgur.com/wII6FD8.png)
 
