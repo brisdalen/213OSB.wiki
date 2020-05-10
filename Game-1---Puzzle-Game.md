@@ -15,5 +15,8 @@ Pressing "launch game 1" will open the puzzle game!
 
 ![The puzzle game starting screen](https://i.imgur.com/t1Uwj2Y.png)
 
+This is our "main scene" for the puzzle game. We have created a player that can push the different pieces in the right place so the puzzle becomes complete. You can move the player with your arrow keys. In order to make the game a little more difficult, you cannot push multiple pieces at the same time. When you have pushed all the pieces in the right spot, you get a popup message that says you have completed the level. 
+
 ![The Game itself](https://i.imgur.com/wII6FD8.png)
 
+Here we have a "Demo" puzzle. The idea behind this scene is that the users can test the puzzle game with a "drag and drop" function. 
