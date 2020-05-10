@@ -1,10 +1,10 @@
-## Game Ideas
-Our future plan is to create other types of games that could be interesting. As we mention we have created some draft of our ideas and we may try to create it.
+## Future plans and Improvements
 
-![Future game ideas 1](https://i.gyazo.com/3a84d546b44d6d76f71558e112bc6545.png)
+### Game Ideas
+Our future plan is to create other types of games that could be interesting. As we mention we have created some drafts of our ideas and we may try to create them at a later time. As the first game, we like ideas that could be used for more than just computer science based learning games.
 
+![Future game ideas 1](https://i.gyazo.com/471d66d6144282c93bb107cceed83ff9.png)
 
-## Further improvements
 
 ### Interface
 * The process of adding new games to the interface is not good. First of all, you need to add a JButton, add a listener with the correct path, and finally add it to the list of launchers. That is at least 3 different places where things can go wrong, so an obvious improvement to this system is to simplify and make it easier to add games to the interface. One solution could be that you have to add your exported game into its own folder, and then add that folder to a list of games, that would be parsed by the interface. The same issue is present for the game editors as well.
